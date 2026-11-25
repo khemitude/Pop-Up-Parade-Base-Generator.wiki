@@ -1,6 +1,6 @@
 # Figure Measurements Database
 
-This page lists the pre-measured POP UP PARADE figures included in [`figures.json`](https://github.com/khemitude/Pop-Up-Parade-Base-Generator/blob/main/figures.json), along with notes on peg shapes, spacing, and clearances.
+This page lists the pre-measured POP UP PARADE figures included in [`figures.js`](https://github.com/khemitude/Pop-Up-Parade-Base-Generator/blob/main/figures.js), along with notes on peg shapes, spacing, and clearances.
 
 > **Note:** Always verify fit with the **Peg-Fit Test Gauge** (`1.8–6.2 mm` in `0.2 mm` steps) before printing a full base—printer tolerances vary by nozzle, filament, and flow rate.
 
