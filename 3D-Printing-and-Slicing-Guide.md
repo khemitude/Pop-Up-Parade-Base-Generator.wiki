@@ -28,7 +28,7 @@ Practical tips for getting snug peg fits and clean display finishes on FDM and r
 | Base Mode | Orientation | Notes |
 | :--- | :--- | :--- |
 | **Solid / Stepped Plinth** | **Right-side up** (flat bottom on build plate) | Cleanest peg holes and crispest stepped bevels. Use **Ironing** on top surfaces if you want a smooth matte finish. |
-| **Hollow Shell (Experimental)** | **Face-down** (top display surface on build plate) | Mimics injection-molded PUP bases with internal peg bosses. Gives the top face your build plate's textured/smooth PEI finish. |
+| **Hollow Shell** | **Face-down** (top display surface on build plate) | Mimics injection-molded PUP bases with internal peg bosses. Gives the top face your build plate's textured/smooth PEI finish. When paired with **Stepped Plinth**, the inner cavity wall adds a 45° chamfer so overhangs print cleanly without supports. |
 
 ---
 
