@@ -9,8 +9,8 @@ Practical tips for getting snug peg fits and clean display finishes on FDM and r
 1. Print [`pup_peg_fit_test_gauge_1.8_to_6.2mm.stl`](https://github.com/khemitude/Pop-Up-Parade-Base-Generator/blob/main/pup_peg_fit_test_gauge_1.8_to_6.2mm.stl) (~10 minutes).
 2. Test your figure's pegs in the numbered holes (`1.8 mm` to `6.2 mm` in `0.2 mm` increments) until you find the hole that slides in firmly without forcing.
 3. **How to set Hole Clearance (`+mm`)**:
-   - If you enter the **exact gauge hole diameter** that fits snugly (or used **Auto-Detect Base Holes**), set **Hole Clearance** to **`0.00`**.
-   - If you enter **raw caliper measurements** of the peg itself, start with **`0.15–0.25 mm`** clearance for typical FDM printers (or `0.05–0.10 mm` for well-calibrated resin printers).
+   - **Always keep a hole tolerance** (`0.15–0.20 mm` recommended for FDM) unless you have already verified the exact fit on the physical **Peg-Fit Test Gauge** or enabled XY hole compensation (e.g., `+0.10 mm`) in your slicer.
+   - Printing at `0.00` clearance without slicer XY hole compensation can make holes too tight due to FDM inward shrinkage and **snap fragile figure pegs**—never force a tight peg into a hole.
 
 ---
 

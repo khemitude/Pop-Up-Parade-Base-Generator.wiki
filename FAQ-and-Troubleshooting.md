@@ -22,7 +22,8 @@
 ## 3D Printing & Fit
 
 ### Pegs are too tight or too loose after printing
-- Never force a tight peg into a printed hole—use a small round file or drill bit, or adjust **Hole Clearance (+mm)** in `0.05 mm` steps and re-export.
+- **Never force a tight peg into a printed hole**—figure pegs are brittle and can snap easily. Use a small round file/drill bit, or increase **Hole Clearance (+mm)** in `0.05 mm` steps (or add `+0.10 mm` XY hole compensation in your slicer) and re-export.
+- **Always keep a tolerance**: `0.15–0.20 mm` is a safe starting point for FDM unless you already tested the exact hole size on the **Peg-Fit Test Gauge**.
 - Remember: **Hexagon (Keyed)** holes use `diameter` as the **flat-to-flat** width.
 
 ### Peg bottoms out before the foot sits flush on the base
