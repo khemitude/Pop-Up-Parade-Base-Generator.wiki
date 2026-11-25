@@ -21,6 +21,7 @@ Practical tips for getting snug peg fits and clean display finishes on FDM and r
 - **Walls / Perimeters**: `3–4` walls so peg holes have strong, rigid walls that won't split when inserting tight pegs.
 - **Infill**: `15–20%` Gyroid or Grid (increase to `30%+` or enable **Underside Magnet Pocket** if the figure is top-heavy).
 - **Supports**: **None required** for solid, stepped, or magnet-pocket bases.
+- **Layer Preview Check**: Glance at the sliced layer preview before printing—especially when using **Stamp Figure Name on Underside** or close multi-pin bosses.
 
 ---
 
