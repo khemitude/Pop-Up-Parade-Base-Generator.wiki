@@ -11,6 +11,7 @@ Practical tips for getting snug peg fits and clean display finishes on FDM and r
 3. **How to set Hole Clearance (`+mm`)**:
    - **Always keep a hole tolerance** (`0.15–0.20 mm` recommended for FDM) unless you have already verified the exact fit on the physical **Peg-Fit Test Gauge** or enabled XY hole compensation (e.g., `+0.10 mm`) in your slicer.
    - Printing at `0.00` clearance without slicer XY hole compensation can make holes too tight due to FDM inward shrinkage and **snap fragile figure pegs**—never force a tight peg into a hole.
+4. **Test Multi-Peg Spacing Fast**: Before printing a full `14 mm` base, click **Download Fit-Test Strip (2 mm)** in the app to print a compact `2 mm` strip (~5–8 min, ~3–4 g) wrapping just that figure's peg holes to verify spacing and fit.
 
 ---
 
