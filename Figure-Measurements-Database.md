@@ -14,7 +14,7 @@ This page lists the pre-measured POP UP PARADE figures included in [`figures.jso
 | **Shirakami Fubuki** | Hololive Gamers / Gen 1 | 3 | `3.3`, `4.5` (Left Heel/Toe), `4.9` (Right) | `hexagon` | Tail/coat clearance check recommended. |
 | **Ookami Mio** | Hololive Gamers | 3 | `5.5` (Right), `3.1` (Left Heel), `5.2` (Left Toe) | `hexagon` | Measure both foot pegs; check if one peg is keyed/D-shaped. |
 | **Inugami Korone** | Hololive Gamers | 3 | `4.2`, `4.2`, `4.2` | `hexagon` | Check if pose has a forward/back foot offset. |
-| **Nekomata Okayu** | Hololive Gamers | 3 | `5.1` (Left Toe), `6.1` (Left Heel), `6.0` (Right) | `hexagon` | Measure both foot pegs and center-to-center spacing. |
+| **Nekomata Okayu** | Hololive Gamers | 3 | `6.0` (Left), `5.1` (Right Heel), `6.1` (Right Toe) | `hexagon` | Measure both foot pegs and center-to-center spacing. |
 | **Shishiro Botan** | Hololive Gen 5 | 3 | `5.4` (Left), `3.1` (Right Heel), `5.4` (Right Toe) | `hexagon` | Wide/dynamic stance; verify foot spacing. |
 | **Sakura Miko** | Hololive Gen 0 | 1 | `4.5` | `keyhole` (`90°`) | Single-peg keyed foot (`Round + Square Key`). |
 | **Hoshimachi Suisei (SP)** | Hololive Gen 0 — SP | 3 | `3.5` (Left Heel), `4.3` (Left Toe), `3.5` (Right) | `hexagon` | 3-peg triangle: Left foot 10.18 mm c2c, Right foot 41.89 mm to heel / 40.58 mm to toe, 6.2 mm peg length. |
